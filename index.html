@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prakriti &amp; Ravi | Wedding Invitation - 9th March 2027</title>
+  <meta property="og:title" content="Prakriti &amp; Ravi | Wedding Invitation" />
+  <meta property="og:description" content="8th &amp; 9th March 2027 - Prakriti (Bhola &amp; Abha) and Ravi (Preman &amp; Geeta)." />
+  <style>
+    :root {
+      --paper: #FBF5E6;
+      --paper-soft: #F4EAD3;
+      --olive: #3F4A32;
+      --olive-muted: #667058;
+      --maroon: #681620;
+      --maroon-deep: #3F0B12;
+      --gold: #C89D3C;
+      --gold-bright: #F0D48A;
+      --ink: #2B2A22;
+      --muted: #656051;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background:
+        radial-gradient(circle at 18% 12%, rgba(200, 157, 60, 0.08), transparent 42%),
+        radial-gradient(circle at 82% 88%, rgba(63, 74, 50, 0.07), transparent 45%),
+        var(--paper);
+      color: var(--ink);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    body.gate-locked { overflow: hidden; }
+
+    h1, h2, h3, .serif {
+      font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+      overflow-wrap: break-word;
+    }
+
+    .devanagari {
+      font-family: "Noto Serif Devanagari", "Kohinoor Devanagari", "Nirmala UI", "Mangal", Georgia, serif;
+      line-height: 1.75;
+      overflow-wrap: break-word;
+    }
+
+    .ganesh-badge {
+      border-radius: 50%;
+      padding: 6px;
+      background: radial-gradient(circle, #FFFDF8, #F4E6CE);
+      border: 2px solid var(--gold);
+      box-shadow: 0 8px 22px rgba(63, 74, 50, 0.14);
+      display: grid;
+      place-items: center;
+      margin: 0 auto 0.75rem;
+      overflow: hidden;
+    }
+
+    .ganesh-badge--gate {
+      width: clamp(82px, 22vw, 96px);
+      height: clamp(82px, 22vw, 96px);
+    }
+
+    .ganesh-badge--hero {
+      width: clamp(104px, 26vw, 132px);
+      height: clamp(104px, 26vw, 132px);
+      margin-bottom: 0.85rem;
+    }
+
+    .ganesh-badge--sm {
+      width: 64px;
+      height: 64px;
+      padding: 5px;
+    }
+
+    .ganesh-badge--footer {
+      width: 56px;
+      height: 56px;
+      padding: 4px;
+    }
+
+    .ganesh-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+      display: block;
+    }
+
+    .ganesh-fallback {
+      width: 100%;
+      height: 100%;
+      display: none;
+    }
+
+    .gate-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 3000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      transition: opacity 0.9s ease 0.75s, visibility 0.9s ease 0.75s;
+    }
+
+    .gate-overlay.is-open {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .gate-panel {
+      position: fixed;
+      top: 0;
+      bottom: 0;
+      width: 50vw;
+      background:
+        radial-gradient(circle at 50% 25%, rgba(240, 212, 138, 0.16), transparent 55%),
+        repeating-linear-gradient(135deg, rgba(200, 157, 60, 0.05) 0 14px, transparent 14px 28px),
+        linear-gradient(160deg, var(--maroon), var(--maroon-deep));
+      transition: transform 1.25s cubic-bezier(0.77, 0, 0.175, 1);
+      box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .gate-left { left: 0; border-right: 3px solid var(--gold); }
+    .gate-right { right: 0; border-left: 3px solid var(--gold); }
+
+    .gate-panel::after {
+      content: "";
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(240, 212, 138, 0.45);
+      pointer-events: none;
+    }
+
+    .gate-overlay.is-open .gate-left { transform: translateX(-102%); }
+    .gate-overlay.is-open .gate-right { transform: translateX(102%); }
+
+    .gate-medallion {
+      position: relative;
+      z-index: 2;
+      width: min(90vw, 360px);
+      padding: clamp(1.4rem, 4vw, 2.1rem) clamp(1.1rem, 4vw, 1.6rem);
+      text-align: center;
+      border-radius: 999px 999px 24px 24px;
+      background: radial-gradient(circle at top, #FFFDF8, #F4E6CE);
+      border: 3px double var(--gold);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      transition: transform 0.65s ease, opacity 0.55s ease;
+    }
+
+    .gate-overlay.is-open .gate-medallion {
+      transform: scale(0.88);
+      opacity: 0;
+    }
+
+    .gate-names {
+      font-size: clamp(1.75rem, 6.5vw, 2.35rem);
+      color: var(--maroon);
+      line-height: 1.12;
+      margin: 0.4rem 0 0.2rem;
+    }
+
+    .gate-sub {
+      font-size: clamp(0.7rem, 2.5vw, 0.78rem);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .btn-gate {
+      margin-top: 1.15rem;
+      padding: 0.8rem 1.55rem;
+      border: 1px solid var(--gold);
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--maroon), #8A202D);
+      color: var(--gold-bright);
+      font-family: inherit;
+      font-size: clamp(0.74rem, 2.6vw, 0.82rem);
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(63, 11, 18, 0.3);
+    }
+
+    .petals, .burst-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 50;
+    }
+
+    .burst-layer { z-index: 1100; }
+
+    .petal {
+      position: absolute;
+      top: -10vh;
+      border-radius: 70% 30% 70% 30%;
+      opacity: 0.45;
+      animation: drift linear infinite;
+    }
+
+    .burst-petal {
+      position: absolute;
+      top: -6vh;
+      border-radius: 70% 30% 70% 30%;
+      opacity: 0.9;
+      animation: burstFall linear forwards;
+    }
+
+    @keyframes drift {
+      0% { transform: translate3d(0, -5vh, 0) rotate(0deg); }
+      100% { transform: translate3d(10vw, 112vh, 0) rotate(320deg); }
+    }
+
+    @keyframes burstFall {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0.95; }
+      85% { opacity: 0.85; }
+      100% { transform: translate3d(var(--dx, 40px), 112vh, 0) rotate(420deg); opacity: 0; }
+    }
+
+    .audio-fab {
+      position: fixed;
+      right: 0.85rem;
+      bottom: 0.85rem;
+      z-index: 1200;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.65rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--gold);
+      background: rgba(63, 74, 50, 0.95);
+      color: #FFFDF8;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.85rem clamp(1rem, 4vw, 3rem);
+      background: rgba(251, 245, 230, 0.95);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(63, 74, 50, 0.16);
+    }
+
+    .nav-logo {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.1rem, 3.5vw, 1.35rem);
+      font-weight: 700;
+      color: var(--olive);
+      text-decoration: none;
+      letter-spacing: 0.12em;
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: clamp(0.75rem, 2.5vw, 1.5rem);
+      list-style: none;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--olive);
+      font-size: clamp(0.68rem, 2.2vw, 0.76rem);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: clamp(2.8rem, 7vw, 4.5rem) clamp(1rem, 4vw, 2rem);
+      background: radial-gradient(circle at 50% 18%, #FFFDF8 0%, var(--paper) 62%, var(--paper-soft) 100%);
+      border-bottom: 3px double rgba(200, 157, 60, 0.75);
+    }
+
+    .mantra {
+      color: var(--olive);
+      font-size: clamp(0.95rem, 3.3vw, 1.15rem);
+      font-weight: 600;
+      max-width: 580px;
+      padding: 0 0.25rem;
+    }
+
+    .shloka-word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+      margin-right: 0.24em;
+    }
+
+    .shloka-word.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .eyebrow {
+      margin-top: 0.75rem;
+      font-size: clamp(0.86rem, 2.6vw, 1rem);
+      font-weight: 700;
+      color: var(--maroon);
+    }
+
+    .hero h1 {
+      margin-top: 0.35rem;
+      font-size: clamp(2.4rem, 9.5vw, 5rem);
+      font-weight: 600;
+      line-height: 1.08;
+      color: var(--olive);
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+      font-style: italic;
+      font-weight: 500;
+    }
+
+    .date-btn {
+      margin-top: 1rem;
+      padding: 0.5rem clamp(1rem, 4vw, 1.8rem);
+      border: none;
+      border-top: 1px solid var(--gold);
+      border-bottom: 1px solid var(--gold);
+      background: transparent;
+      color: var(--olive);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.08rem, 4vw, 1.6rem);
+      letter-spacing: 0.08em;
+      cursor: pointer;
+    }
+
+    .date-hint {
+      margin-top: 0.35rem;
+      font-size: 0.74rem;
+      color: var(--olive-muted);
+    }
+
+    .scroll-pill {
+      margin-top: 1.25rem;
+      padding: 0.58rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid rgba(63, 74, 50, 0.32);
+      background: #FFFDF8;
+      color: var(--olive);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.92rem;
+      letter-spacing: 0.14em;
+      cursor: pointer;
+      box-shadow: 0 6px 18px rgba(63, 74, 50, 0.08);
+    }
+
+    .scroll-note {
+      margin-top: 0.55rem;
+      max-width: 440px;
+      padding: 0.65rem 1rem;
+      border-radius: 12px;
+      background: rgba(255, 253, 248, 0.92);
+      border: 1px dashed rgba(200, 157, 60, 0.7);
+      font-size: 0.84rem;
+      color: var(--olive);
+      display: none;
+    }
+
+    .scroll-note.is-open { display: block; }
+
+    .hero-actions {
+      margin-top: 1.35rem;
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .btn-solid, .btn-outline {
+      display: inline-block;
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      font-size: clamp(0.72rem, 2.4vw, 0.78rem);
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    .btn-solid {
+      background: var(--olive);
+      color: #FFFDF8;
+      border: 1px solid var(--olive);
+    }
+
+    .btn-outline {
+      background: rgba(255, 253, 248, 0.86);
+      color: var(--olive);
+      border: 1px solid var(--olive);
+    }
+
+    .countdown {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(64px, 92px));
+      gap: clamp(0.45rem, 2vw, 0.9rem);
+      justify-content: center;
+      margin-top: 1.9rem;
+      width: 100%;
+    }
+
+    .time-box {
+      padding: clamp(0.65rem, 2.4vw, 0.9rem) 0.4rem;
+      border-radius: 12px;
+      background: rgba(255, 253, 248, 0.92);
+      border: 1px solid rgba(200, 157, 60, 0.55);
+    }
+
+    .time-box span {
+      display: block;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.45rem, 5vw, 2.1rem);
+      font-weight: 700;
+      line-height: 1.05;
+      color: var(--olive);
+    }
+
+    .time-box small {
+      font-size: clamp(0.6rem, 1.9vw, 0.68rem);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    section {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: clamp(2.8rem, 6vw, 4.5rem) clamp(1rem, 4vw, 1.5rem);
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: clamp(1.75rem, 4vw, 2.4rem);
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.65rem, 5.5vw, 2.7rem);
+      line-height: 1.18;
+      color: var(--olive);
+    }
+
+    .rule {
+      width: 72px;
+      height: 2px;
+      background: var(--gold);
+      margin: 0.65rem auto 0;
+    }
+
+    .invitation-box {
+      background: linear-gradient(180deg, #FFFDF8, var(--paper-soft));
+      border: 2px double var(--gold);
+      border-radius: 20px;
+      padding: clamp(1.8rem, 5vw, 2.8rem) clamp(1.1rem, 4vw, 1.8rem);
+      text-align: center;
+    }
+
+    .invitation-quote {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.08rem, 3.5vw, 1.45rem);
+      max-width: 720px;
+      margin: 0.75rem auto 0;
+    }
+
+    .families {
+      margin-top: 1.85rem;
+      padding-top: 1.65rem;
+      border-top: 1px dashed var(--gold);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .family-card h3 {
+      font-size: clamp(1.5rem, 4.5vw, 1.85rem);
+      color: var(--olive);
+    }
+
+    .parents {
+      margin-top: 0.25rem;
+      font-size: clamp(0.95rem, 3vw, 1.05rem);
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .family-role {
+      font-size: 0.74rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .events-track {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .carousel-controls {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .carousel-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      border: 1px solid var(--olive);
+      background: #FFFDF8;
+      color: var(--olive);
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .carousel-dots {
+      display: flex;
+      gap: 0.45rem;
+    }
+
+    .carousel-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(63, 74, 50, 0.28);
+      cursor: pointer;
+    }
+
+    .carousel-dot.is-active {
+      background: var(--olive);
+    }
+
+    .card {
+      background: #FFFDF8;
+      border: 1px solid rgba(200, 157, 60, 0.5);
+      border-radius: 16px;
+      padding: clamp(1.4rem, 4vw, 1.9rem) clamp(1.1rem, 3.5vw, 1.5rem);
+      text-align: center;
+      box-shadow: 0 10px 26px rgba(63, 74, 50, 0.06);
+    }
+
+    .card--highlight {
+      border: 2px solid var(--gold);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 0.25rem 0.8rem;
+      border-radius: 999px;
+      background: var(--paper-soft);
+      color: var(--olive);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    .tag--primary {
+      background: var(--olive);
+      color: #FFFDF8;
+    }
+
+    .tag.devanagari {
+      font-size: 0.8rem;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .card h3 {
+      margin-top: 0.7rem;
+      font-size: clamp(1.15rem, 3.8vw, 1.45rem);
+      color: var(--olive);
+    }
+
+    .card p {
+      font-size: clamp(0.88rem, 2.7vw, 0.95rem);
+    }
+
+    .card-meta {
+      margin: 0.35rem 0 0.7rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    .card-actions {
+      margin-top: 1.1rem;
+      display: flex;
+      gap: 0.55rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 2500;
+      background: rgba(28, 27, 22, 0.64);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.is-open { display: flex; }
+
+    .modal-card {
+      width: min(94vw, 440px);
+      background: var(--paper);
+      border: 2px double var(--gold);
+      border-radius: 20px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .modal-card h3 {
+      margin-top: 0.65rem;
+      font-size: 1.8rem;
+      color: var(--olive);
+    }
+
+    .modal-card p {
+      margin-top: 0.55rem;
+      font-size: 0.95rem;
+    }
+
+    .rsvp-box {
+      background: linear-gradient(155deg, var(--olive), #2B3322);
+      color: #FFFDF8;
+      border-radius: 22px;
+      padding: clamp(2rem, 5vw, 3rem) clamp(1.1rem, 4vw, 1.8rem);
+      border: 2px solid var(--gold);
+    }
+
+    .rsvp-box h2 {
+      text-align: center;
+      font-size: clamp(1.75rem, 5.5vw, 2.65rem);
+      color: var(--gold-bright);
+    }
+
+    .rsvp-lead {
+      text-align: center;
+      color: rgba(255, 253, 248, 0.86);
+      font-size: clamp(0.84rem, 2.6vw, 0.92rem);
+      margin: 0.4rem auto 1.6rem;
+      max-width: 520px;
+    }
+
+    .rsvp-form {
+      max-width: 540px;
+      margin: 0 auto;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .rsvp-form label {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      margin-bottom: 0.3rem;
+    }
+
+    .rsvp-form input,
+    .rsvp-form select,
+    .rsvp-form textarea {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border-radius: 8px;
+      border: 1px solid rgba(240, 212, 138, 0.42);
+      background: rgba(255, 255, 255, 0.1);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+
+    .rsvp-form input::placeholder,
+    .rsvp-form textarea::placeholder {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .rsvp-form select option {
+      background: #2B3322;
+      color: #FFFFFF;
+    }
+
+    .btn-gold {
+      margin-top: 0.35rem;
+      padding: 0.95rem;
+      border: none;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #2B2A22;
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .rsvp-status {
+      margin-top: 0.85rem;
+      text-align: center;
+      color: var(--gold-bright);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2.6rem 1.25rem 5rem;
+      background: var(--paper-soft);
+      border-top: 1px solid rgba(200, 157, 60, 0.45);
+      color: var(--muted);
+      font-size: clamp(0.8rem, 2.5vw, 0.86rem);
+    }
+
+    footer .serif {
+      font-size: clamp(1.5rem, 4.5vw, 1.9rem);
+      color: var(--olive);
+      margin-top: 0.35rem;
+    }
+
+    @media (max-width: 760px) {
+      .events-track {
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+      }
+      .events-track::-webkit-scrollbar { display: none; }
+      .events-track .card {
+        flex: 0 0 100%;
+        scroll-snap-align: center;
+      }
+      .carousel-controls {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .btn-solid, .btn-outline {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body class="gate-locked">
+  <div class="petals" id="petals" aria-hidden="true"></div>
+  <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <g id="ganesh-emblem" viewBox="0 0 160 160">
+        <path d="M72 22 C76 12, 84 12, 88 22 C84 26, 76 26, 72 22 Z" fill="#B28222" />
+        <path d="M58 36 C68 22, 94 22, 104 38" fill="none" stroke="#B28222" stroke-width="4" stroke-linecap="round" />
+        <path d="M62 44 C72 34, 92 34, 102 46" fill="none" stroke="#B28222" stroke-width="3" stroke-linecap="round" />
+        <path d="M58 52 C42 38, 28 52, 38 68 C42 74, 49 72, 54 66" fill="none" stroke="#B28222" stroke-width="4.5" stroke-linecap="round" />
+        <path d="M104 54 C122 44, 134 60, 120 76 C113 84, 102 84, 94 78" fill="none" stroke="#B28222" stroke-width="4.5" stroke-linecap="round" />
+        <path d="M62 56 C66 42, 102 44, 100 64 C98 76, 86 84, 78 96 C74 104, 82 114, 92 108 C98 104, 96 96, 89 98" fill="none" stroke="#B28222" stroke-width="5" stroke-linecap="round" />
+        <path d="M78 46 V55 M85 46 V55 M78 55 Q81.5 59 85 55" fill="none" stroke="#B28222" stroke-width="2.2" stroke-linecap="round" />
+        <circle cx="81.5" cy="50" r="1.8" fill="#B28222" />
+        <path d="M66 61 Q71 58 75 62" fill="none" stroke="#B28222" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M87 62 Q92 59 96 63" fill="none" stroke="#B28222" stroke-width="2.4" stroke-linecap="round" />
+        <path d="M30 74 C24 88, 36 96, 44 84" fill="none" stroke="#B28222" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M116 74 C121 66, 126 66, 130 74 C126 80, 120 80, 116 74 Z" fill="#B28222" />
+        <path d="M106 86 Q122 92 136 84" fill="none" stroke="#B28222" stroke-width="3.6" stroke-linecap="round" />
+        <path d="M46 92 C22 104, 24 132, 68 140" fill="none" stroke="#B28222" stroke-width="5" stroke-linecap="round" />
+        <path d="M114 94 C138 104, 134 128, 96 136" fill="none" stroke="#B28222" stroke-width="5" stroke-linecap="round" />
+        <path d="M56 106 Q78 126 102 108" fill="none" stroke="#B28222" stroke-width="3.4" stroke-linecap="round" />
+        <circle cx="78" cy="121" r="4.2" fill="none" stroke="#B28222" stroke-width="2.4" />
+        <path d="M84 134 C76 142, 82 152, 88 148" fill="none" stroke="#B28222" stroke-width="3.4" stroke-linecap="round" />
+      </g>
+    </defs>
+  </svg>
+
+  <div class="gate-overlay" id="gateOverlay" role="dialog" aria-modal="true" aria-label="Open wedding invitation">
+    <div class="gate-panel gate-left"></div>
+    <div class="gate-panel gate-right"></div>
+    <div class="gate-medallion">
+      <div class="ganesh-badge ganesh-badge--gate">
+        <img src="ganesh.png" alt="Shree Ganesh" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <svg class="ganesh-fallback" viewBox="0 0 160 160" aria-hidden="true"><use href="#ganesh-emblem" /></svg>
+      </div>
+      <p class="devanagari mantra">॥ श्री गणेशाय नमः ॥</p>
+      <h2 class="gate-names">Prakriti &amp; Ravi</h2>
+      <p class="gate-sub">Tuesday &bull; 9th March 2027</p>
+      <button type="button" class="btn-gate" id="openGateBtn">Open Invitation</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+  <button type="button" class="audio-fab" id="audioToggle" aria-pressed="false">
+    <span id="audioLabel">Play Music</span>
+  </button>
+
+  <nav>
+    <a href="#" class="nav-logo">P &bull; R</a>
+    <ul class="nav-links">
+      <li><a href="#invitation">Invitation</a></li>
+      <li><a href="#shlokas" class="devanagari">श्लोकाः</a></li>
+      <li><a href="#venue">Events</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="ganesh-badge ganesh-badge--hero">
+      <img src="ganesh.png" alt="Shree Ganesh" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+      <svg class="ganesh-fallback" viewBox="0 0 160 160" aria-label="Shree Ganesh emblem"><use href="#ganesh-emblem" /></svg>
+    </div>
+    <p class="devanagari mantra" id="heroShloka" data-line1="वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।" data-line2="निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥">
+      वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ ।<br />
+      निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥
+    </p>
+    <p class="eyebrow devanagari">शुभ विवाहः</p>
+    <h1>Prakriti <span>&amp;</span> Ravi</h1>
+    <button type="button" class="date-btn" id="dateCalendarBtn">Tuesday, 9th March 2027</button>
+    <p class="date-hint">Tap date to save all events</p>
+
+    <button type="button" class="scroll-pill" id="scrollToggle" aria-expanded="false">P &bull; R</button>
+    <div class="scroll-note" id="scrollNote">
+      Two families, two days of celebration, and a shower of rose and marigold petals for Prakriti &amp; Ravi.
+    </div>
+
+    <div class="hero-actions">
+      <a class="btn-solid" id="venueLink" href="#" target="_blank" rel="noopener">Open Venue Map</a>
+    </div>
+
+    <div class="countdown" aria-label="Countdown to wedding day">
+      <div class="time-box"><span id="days">00</span><small>Days</small></div>
+      <div class="time-box"><span id="hours">00</span><small>Hours</small></div>
+      <div class="time-box"><span id="minutes">00</span><small>Mins</small></div>
+      <div class="time-box"><span id="seconds">00</span><small>Secs</small></div>
+    </div>
+  </header>
+
+  <section id="invitation">
+    <div class="invitation-box">
+      <div class="ganesh-badge ganesh-badge--sm">
+        <img src="ganesh.png" alt="Shree Ganesh" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+        <svg class="ganesh-fallback" viewBox="0 0 160 160" aria-hidden="true"><use href="#ganesh-emblem" /></svg>
+      </div>
+      <p class="invitation-quote">
+        With the grace of Shree Ganesh and the warmth of our elders, we invite you to share in the laughter,
+        sacred vows, and evening feast as Prakriti and Ravi begin their life together.
+      </p>
+      <div class="families">
+        <div class="family-card">
+          <p class="family-role">Bride</p>
+          <h3>Prakriti</h3>
+          <p class="parents">Father: Bhola</p>
+          <p class="parents">Mother: Abha</p>
+        </div>
+        <div class="family-card">
+          <p class="family-role">Groom</p>
+          <h3>Ravi</h3>
+          <p class="parents">Father: Preman</p>
+          <p class="parents">Mother: Geeta</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="shlokas">
+    <div class="section-head">
+      <h2 class="devanagari">मङ्गल श्लोकाः</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <span class="tag devanagari">मङ्गलाचरणम्</span>
+        <h3 class="devanagari">
+          मङ्गलं भगवान् विष्णुर्मङ्गलं गरुडध्वजः ।<br />
+          मङ्गलं पुण्डरीकाक्षो मङ्गलाय तनो हरिः ॥
+        </h3>
+      </article>
+      <article class="card">
+        <span class="tag devanagari">सप्तपदी</span>
+        <h3 class="devanagari">
+          सखा सप्तपदा भव ।<br />
+          सखायौ सप्तपदा बभूव ।<br />
+          सख्यं ते गमेयं सख्यात् ते मा योषम् ॥
+        </h3>
+      </article>
+      <article class="card">
+        <span class="tag devanagari">आशीर्वादः</span>
+        <h3 class="devanagari">
+          गृह्णामि ते सौभगत्वाय हस्तं<br />
+          मया पत्या जरदष्टिर्यथासः ॥
+        </h3>
+      </article>
+    </div>
+  </section>
+
+  <section id="venue">
+    <div class="section-head">
+      <h2>Events &amp; Wedding Venue</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="events-track" id="eventsTrack">
+      <article class="card">
+        <span class="tag">Pre-Wedding</span>
+        <h3>Haldi</h3>
+        <p class="card-meta">Monday, 8th March 2027 &bull; 11:00 AM onwards</p>
+        <p>Join us for turmeric blessings, marigold petals, and morning festivities.</p>
+        <div class="card-actions">
+          <button type="button" class="btn-outline view-card-btn" data-tag="Pre-Wedding" data-title="Haldi" data-meta="Monday, 8th March 2027 - 11:00 AM onwards" data-desc="Join us for turmeric blessings, marigold petals, and morning festivities.">View Card</button>
+        </div>
+      </article>
+      <article class="card">
+        <span class="tag">Evening Celebration</span>
+        <h3>Engagement &amp; Sangeet</h3>
+        <p class="card-meta">Monday, 8th March 2027 &bull; 6:00 PM onwards</p>
+        <p>Ring exchange, music, dance, and dinner with both families.</p>
+        <div class="card-actions">
+          <button type="button" class="btn-outline view-card-btn" data-tag="Evening Celebration" data-title="Engagement & Sangeet" data-meta="Monday, 8th March 2027 - 6:00 PM onwards" data-desc="Ring exchange, music, dance, and dinner with both families.">View Card</button>
+        </div>
+      </article>
+      <article class="card card--highlight">
+        <span class="tag tag--primary">Wedding Ceremony</span>
+        <h3>Wedding Venue</h3>
+        <p class="card-meta">Tuesday, 9th March 2027 &bull; Evening</p>
+        <p>Baraat welcome, Jaimala, dinner, and Pheras. Tap below for live navigation.</p>
+        <div class="card-actions">
+          <button type="button" class="btn-outline view-card-btn" data-tag="Wedding Ceremony" data-title="Wedding Venue" data-meta="Tuesday, 9th March 2027 - Evening" data-desc="Baraat welcome, Jaimala, dinner, and Pheras.">View Card</button>
+          <a class="btn-solid" id="venueCardLink" href="#" target="_blank" rel="noopener">Directions</a>
+        </div>
+      </article>
+    </div>
+    <div class="carousel-controls" aria-label="Swipe events">
+      <button type="button" class="carousel-btn" id="prevEventBtn" aria-label="Previous event">&lsaquo;</button>
+      <div class="carousel-dots" id="carouselDots">
+        <button type="button" class="carousel-dot is-active" data-index="0" aria-label="Haldi"></button>
+        <button type="button" class="carousel-dot" data-index="1" aria-label="Engagement and Sangeet"></button>
+        <button type="button" class="carousel-dot" data-index="2" aria-label="Wedding Venue"></button>
+      </div>
+      <button type="button" class="carousel-btn" id="nextEventBtn" aria-label="Next event">&rsaquo;</button>
+    </div>
+  </section>
+
+  <div class="modal-backdrop" id="eventModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <span class="tag" id="modalTag">Event</span>
+      <h3 id="modalTitle">Event</h3>
+      <p class="card-meta" id="modalMeta"></p>
+      <p id="modalDesc"></p>
+      <div class="card-actions" style="margin-top:1.3rem">
+        <a class="btn-solid" id="modalMapLink" href="#" target="_blank" rel="noopener">Open in Google Maps</a>
+        <button type="button" class="btn-outline" id="closeModalBtn">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <section id="rsvp">
+    <div class="rsvp-box">
+      <h2>Kindly RSVP</h2>
+      <p class="rsvp-lead">Sends straight to WhatsApp.</p>
+      <form class="rsvp-form" id="rsvpForm">
+        <div>
+          <label for="guestName">Your Name</label>
+          <input id="guestName" type="text" required placeholder="Full name" />
+        </div>
+        <div>
+          <label for="guestCount">Guests Attending</label>
+          <select id="guestCount">
+            <option value="1">1 Guest</option>
+            <option value="2" selected>2 Guests</option>
+            <option value="3">3 Guests</option>
+            <option value="4">4 Guests</option>
+            <option value="5+">5+ Family Members</option>
+          </select>
+        </div>
+        <div>
+          <label for="attendance">Response</label>
+          <select id="attendance">
+            <option value="Joining joyfully">Joining joyfully</option>
+            <option value="Sending blessings from afar">Sending blessings from afar</option>
+          </select>
+        </div>
+        <div>
+          <label for="blessing">Blessings / Note</label>
+          <textarea id="blessing" rows="3" placeholder="Write a wish for Prakriti &amp; Ravi"></textarea>
+        </div>
+        <button type="submit" class="btn-gold">Send RSVP on WhatsApp</button>
+        <p class="rsvp-status" id="rsvpStatus" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="ganesh-badge ganesh-badge--footer">
+      <img src="ganesh.png" alt="Shree Ganesh" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+      <svg class="ganesh-fallback" viewBox="0 0 160 160" aria-hidden="true"><use href="#ganesh-emblem" /></svg>
+    </div>
+    <p class="serif">Prakriti &amp; Ravi</p>
+    <p>8th &amp; 9th March 2027 &bull; Bhola &amp; Abha &bull; Preman &amp; Geeta</p>
+  </footer>
+
+  <script>
+    const RSVP_WHATSAPP = "917903896164";
+    const VENUE_PARTS = ["https:/", "/maps.app.goo.gl", "/1EniyP2hBcoB2oFU8?g_st=ac"];
+    const WA_BASE = ["https:/", "/wa.me", "/"].join("");
+    const VENUE_URL = VENUE_PARTS.join("");
+
+    document.getElementById("venueLink").href = VENUE_URL;
+    document.getElementById("venueCardLink").href = VENUE_URL;
+    document.getElementById("modalMapLink").href = VENUE_URL;
+
+    const petalLayer = document.getElementById("petals");
+    const petalColors = ["#E89B2D", "#F4B942", "#D96B27", "#C95B63"];
+    for (let i = 0; i < 16; i++) {
+      const p = document.createElement("span");
+      p.className = "petal";
+      const size = 9 + (i % 4) * 3;
+      p.style.width = size + "px";
+      p.style.height = Math.round(size * 0.72) + "px";
+      p.style.left = ((i * 6.2) % 100) + "vw";
+      p.style.background = petalColors[i % petalColors.length];
+      p.style.animationDuration = (11 + (i % 6) * 2.4) + "s";
+      p.style.animationDelay = -(i * 1.1) + "s";
+      petalLayer.appendChild(p);
+    }
+
+    function triggerPetalBurst() {
+      const layer = document.getElementById("burstLayer");
+      const colors = ["#C95B63", "#E07A82", "#E89B2D", "#F4B942"];
+      for (let i = 0; i < 28; i++) {
+        const b = document.createElement("span");
+        b.className = "burst-petal";
+        const size = 10 + (i % 4) * 3;
+        b.style.width = size + "px";
+        b.style.height = Math.round(size * 0.72) + "px";
+        b.style.left = ((i * 3.6 + 2) % 96) + "vw";
+        b.style.background = colors[i % colors.length];
+        b.style.setProperty("--dx", ((i % 2 === 0 ? 1 : -1) * (20 + (i % 5) * 14)) + "px");
+        const dur = 4.6 + (i % 5) * 0.55;
+        b.style.animationDuration = dur + "s";
+        b.style.animationDelay = ((i % 7) * 0.14) + "s";
+        layer.appendChild(b);
+        setTimeout(() => b.remove(), 7200);
+      }
+    }
+
+    function revealHeroShloka() {
+      const el = document.getElementById("heroShloka");
+      const lines = [el.dataset.line1.split(" "), el.dataset.line2.split(" ")];
+      el.innerHTML = "";
+      let idx = 0;
+      lines.forEach((words, lineIdx) => {
+        words.forEach((word) => {
+          const span = document.createElement("span");
+          span.className = "shloka-word";
+          span.textContent = word;
+          el.appendChild(span);
+          const delay = 180 + idx * 140;
+          setTimeout(() => span.classList.add("is-visible"), delay);
+          idx++;
+        });
+        if (lineIdx === 0) el.appendChild(document.createElement("br"));
+      });
+    }
+
+    const scrollToggle = document.getElementById("scrollToggle");
+    const scrollNote = document.getElementById("scrollNote");
+    scrollToggle.addEventListener("click", () => {
+      const open = scrollNote.classList.toggle("is-open");
+      scrollToggle.setAttribute("aria-expanded", String(open));
+      triggerPetalBurst();
+    });
+
+    const audioEl = document.getElementById("bgMusic");
+    const audioToggle = document.getElementById("audioToggle");
+    const audioLabel = document.getElementById("audioLabel");
+    let synthCtx = null;
+    let synthTimer = null;
+    let isPlaying = false;
+
+    function setAudioUI(playing, label) {
+      isPlaying = playing;
+      audioToggle.setAttribute("aria-pressed", String(playing));
+      audioLabel.textContent = label;
+    }
+
+    function stopSynth() {
+      if (synthTimer) clearInterval(synthTimer);
+      synthTimer = null;
+      if (synthCtx) synthCtx.close();
+      synthCtx = null;
+    }
+
+    function startSynthFallback() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return;
+      stopSynth();
+      synthCtx = new AudioCtx();
+      const notes = [293.66, 329.63, 369.99, 440.0, 493.88, 440.0, 369.99, 329.63];
+      let step = 0;
+
+      const playNote = () => {
+        if (!synthCtx) return;
+        const now = synthCtx.currentTime;
+        const osc = synthCtx.createOscillator();
+        const filter = synthCtx.createBiquadFilter();
+        const gain = synthCtx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(notes[step % notes.length], now);
+        filter.type = "lowpass";
+        filter.frequency.setValueAtTime(1100, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.045, now + 0.25);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.35);
+        osc.connect(filter).connect(gain).connect(synthCtx.destination);
+        osc.start(now);
+        osc.stop(now + 1.4);
+        step++;
+      };
+
+      playNote();
+      synthTimer = setInterval(playNote, 1450);
+      setAudioUI(true, "Mute Music");
+    }
+
+    async function startMusic() {
+      audioEl.volume = 0.45;
+      try {
+        await audioEl.play();
+        setAudioUI(true, "Mute Music");
+      } catch {
+        startSynthFallback();
+      }
+    }
+
+    function stopMusic() {
+      audioEl.pause();
+      stopSynth();
+      setAudioUI(false, "Play Music");
+    }
+
+    audioToggle.addEventListener("click", () => {
+      if (isPlaying) stopMusic();
+      else startMusic();
+    });
+
+    const gateOverlay = document.getElementById("gateOverlay");
+    document.getElementById("openGateBtn").addEventListener("click", () => {
+      gateOverlay.classList.add("is-open");
+      document.body.classList.remove("gate-locked");
+      revealHeroShloka();
+      startMusic();
+    });
+
+    const targetMs = new Date("2027-03-09T19:00:00+05:30").getTime();
+    function updateCountdown() {
+      const diff = Math.max(0, targetMs - Date.now());
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById("days").textContent = String(d).padStart(2, "0");
+      document.getElementById("hours").textContent = String(h).padStart(2, "0");
+      document.getElementById("minutes").textContent = String(m).padStart(2, "0");
+      document.getElementById("seconds").textContent = String(s).padStart(2, "0");
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+
+    document.getElementById("dateCalendarBtn").addEventListener("click", () => {
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//PrakritiAndRavi//Wedding//EN",
+        "BEGIN:VEVENT",
+        "DTSTART:20270308T053000Z",
+        "DTEND:20270308T083000Z",
+        "SUMMARY:Haldi - Prakriti & Ravi",
+        "DESCRIPTION:Haldi (11:00 AM onwards) for Prakriti & Ravi.",
+        "LOCATION:" + VENUE_URL,
+        "END:VEVENT",
+        "BEGIN:VEVENT",
+        "DTSTART:20270308T123000Z",
+        "DTEND:20270308T163000Z",
+        "SUMMARY:Engagement & Sangeet - Prakriti & Ravi",
+        "DESCRIPTION:Engagement & Sangeet (6:00 PM onwards) for Prakriti & Ravi.",
+        "LOCATION:" + VENUE_URL,
+        "END:VEVENT",
+        "BEGIN:VEVENT",
+        "DTSTART:20270309T133000Z",
+        "DTEND:20270309T180000Z",
+        "SUMMARY:Wedding - Prakriti & Ravi",
+        "DESCRIPTION:Wedding of Prakriti (Bhola & Abha) and Ravi (Preman & Geeta).",
+        "LOCATION:" + VENUE_URL,
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "prakriti-ravi-wedding.ics";
+      link.click();
+      URL.revokeObjectURL(link.href);
+    });
+
+    const track = document.getElementById("eventsTrack");
+    const dots = Array.from(document.querySelectorAll(".carousel-dot"));
+    function scrollToSlide(index) {
+      const clamped = Math.max(0, Math.min(2, index));
+      track.scrollTo({ left: clamped * track.clientWidth, behavior: "smooth" });
+      dots.forEach((d, i) => d.classList.toggle("is-active", i === clamped));
+    }
+    dots.forEach((dot) => {
+      dot.addEventListener("click", () => scrollToSlide(Number(dot.dataset.index)));
+    });
+    document.getElementById("prevEventBtn").addEventListener("click", () => {
+      const current = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      scrollToSlide(current - 1);
+    });
+    document.getElementById("nextEventBtn").addEventListener("click", () => {
+      const current = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      scrollToSlide(current + 1);
+    });
+    track.addEventListener("scroll", () => {
+      const current = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
+      dots.forEach((d, i) => d.classList.toggle("is-active", i === current));
+    });
+
+    const modal = document.getElementById("eventModal");
+    document.querySelectorAll(".view-card-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.getElementById("modalTag").textContent = btn.dataset.tag;
+        document.getElementById("modalTitle").textContent = btn.dataset.title;
+        document.getElementById("modalMeta").textContent = btn.dataset.meta;
+        document.getElementById("modalDesc").textContent = btn.dataset.desc;
+        modal.classList.add("is-open");
+      });
+    });
+    document.getElementById("closeModalBtn").addEventListener("click", () => {
+      modal.classList.remove("is-open");
+    });
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) modal.classList.remove("is-open");
+    });
+
+    document.getElementById("rsvpForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("guestName").value.trim();
+      const count = document.getElementById("guestCount").value;
+      const response = document.getElementById("attendance").value;
+      const note = document.getElementById("blessing").value.trim();
+      const msg = "RSVP for Prakriti & Ravi (8-9 Mar 2027): " + name + " - " + response + " (" + count + ")." + (note ? " Blessing: " + note : "");
+      window.open(WA_BASE + RSVP_WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank", "noopener");
+      document.getElementById("rsvpStatus").textContent = "Opening WhatsApp with your RSVP.";
+      e.target.reset();
+    });
+  </script>
+</body>
+</html>
